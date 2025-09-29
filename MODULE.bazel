@@ -22,10 +22,10 @@ maven = use_extension("@rules_jvm_external//:extensions.bzl", "maven")
 maven.install(
     name = "maven_pitest",
     artifacts = [
-        "org.pitest:pitest:1.15.8",
-        "org.pitest:pitest-entry:1.15.8",
-        "org.pitest:pitest-command-line:1.15.8",
-        "org.pitest:pitest-junit5-plugin:1.2.1",
+        "org.pitest:pitest:1.20.3",
+        "org.pitest:pitest-entry:1.20.3",
+        "org.pitest:pitest-command-line:1.20.3",
+        "org.pitest:pitest-junit5-plugin:1.2.3",
     ],
     fetch_sources = True,
     lock_file = "//:maven_install.json",

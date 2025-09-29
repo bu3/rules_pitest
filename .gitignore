@@ -3,3 +3,7 @@ bazel-*
 .idea/
 .ijwb/
 MODULE.bazel.lock
+
+
+.eclipse
+.vscode
